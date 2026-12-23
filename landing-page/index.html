@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6d3b1">
+  <title>Pour Candles — Refillable soy candles and tealight holders</title>
+  <meta name="description" content="Hand-poured soy candles in three scents inspired by lemon, fresh herbs and sandalwood. Hand-cast concrete holders in Charcoal and Natural Stone.">
+  <meta property="og:title" content="Pour Candles">
+  <meta property="og:description" content="Hand-poured soy candles and refills. Hand-cast concrete candle and tealight holders in Charcoal and Natural Stone.">
+  <meta property="og:image" content="https://pour-candles.audiodiary.chatgpt.site/assets/share.jpg?v=7">
+  <meta property="og:image:alt" content="A lit Pour candle in a curved concrete vessel">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/hero.webp?v=7" as="image">
+  <link rel="stylesheet" href="style.css?v=14">
+  <script defer src="pour.js?v=14"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M2 12h19M13 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="rings" viewBox="0 0 52 42" fill="currentColor">
+        <ellipse cx="25" cy="7" rx="23" ry="6.4" transform="rotate(-6 25 7)"/>
+        <ellipse cx="28" cy="21" rx="23.5" ry="6.4" transform="rotate(-6 28 21)"/>
+        <ellipse cx="24" cy="35" rx="23" ry="6.4" transform="rotate(-6 24 35)"/>
+      </symbol>
+      <symbol id="brand" viewBox="0 0 748 270" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd">
+        <path d="M0 265V0h111c63 0 99 32 99 90s-38 91-99 91H62v84ZM62 51v79h45c27 0 41-14 41-40 0-25-14-39-41-39Z"/>
+        <path transform="translate(6)" d="M303 63c62 0 104 41 104 104s-42 103-104 103-104-40-104-103S241 63 303 63Zm0 47c-28 0-44 21-44 57s16 56 44 56 44-20 44-56-16-57-44-57Z"/>
+        <path transform="translate(8)" d="M415 68h59v112q0 41 34 41c24 0 39-17 39-46V68h59v197h-57v-27c-12 21-34 32-62 32-46 0-72-28-72-77Z"/>
+        <path transform="translate(8)" d="M622 68h57v36c10-25 30-40 58-40h3v58h-10c-32 0-49 17-49 52v91h-59Z"/>
+      </symbol>
+      <clipPath id="rim">
+        <path d="M483 555C483 465 573 419 718 419C791 419 889 432 949 454C1008 476 1019 531 991 575C1063 626 1078 704 1018 760L995 842H484C456 808 462 744 508 699Q497 663 520 632Q483 597 483 555Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <main>
+    <section class="hero" id="top" aria-label="Pour Candles gallery" aria-roledescription="carousel">
+      <div class="scene">
+        <div class="slide studio active">
+          <div class="backdrop">
+            <img src="assets/hero.webp?v=7" alt="A lit candle in a Natural Stone holder with three softly offset curves">
+          </div>
+          <h1>
+            <svg viewBox="0 0 748 298" role="img" aria-label="Pour Candles">
+              <filter id="heat" filterUnits="userSpaceOnUse" x="-6" y="-6" width="760" height="310" color-interpolation-filters="sRGB">
+                <feFlood flood-color="#808080" result="still"/>
+                <feImage id="plume" width="200" height="768" preserveAspectRatio="none" result="waves"/>
+                <feImage id="falloff" width="748" height="300" preserveAspectRatio="none"/>
+                <feComposite in="waves" operator="in"/>
+                <feComposite in2="still" operator="over" result="air"/>
+                <feDisplacementMap in="SourceGraphic" in2="air" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+              <g>
+                <use href="#brand" width="748" height="242"/>
+                <text x="-2" y="297" textLength="752" font-size="40" font-weight="500" fill="currentColor">CANDLES</text>
+              </g>
+            </svg>
+          </h1>
+          <svg class="foreground" viewBox="0 0 1536 1024" aria-hidden="true">
+            <image href="assets/hero.webp?v=7" width="1536" height="1024" clip-path="url(#rim)"/>
+          </svg>
+        </div>
+        <div class="slide closeup" aria-hidden="true">
+          <img src="assets/macro.webp?v=7" alt="A flame just above the curved rim of a Charcoal concrete holder">
+        </div>
+        <div class="slide overhead" aria-hidden="true">
+          <div>
+            <img src="assets/overhead.webp?v=7" alt="The Charcoal holder and soy refill from above, showing their matching pebble shapes">
+          </div>
+        </div>
+        <div class="slide evening" aria-hidden="true">
+          <img src="assets/dusk.webp?v=7" alt="A Natural Stone candle holder on a walnut table at dusk">
+        </div>
+      </div>
+      <header>
+        <a href="#top" class="mark" aria-label="Pour Candles home"><svg viewBox="0 0 52 42"><use href="#rings"/></svg></a>
+        <nav>
+          <a href="#candle"><span>The </span>Candle</a>
+          <a href="#refills">Refills</a>
+          <a href="#tealights">Tealights</a>
+          <a href="#about">About</a>
+        </nav>
+        <button class="order" type="button">Order <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </header>
+      <div class="bar">
+        <a class="caption" href="#candle">Concrete Candle <span>$60</span></a>
+        <a class="scroll" href="#candle" aria-label="Scroll to the candle"><svg><use href="#arrow"/></svg></a>
+        <div class="controls">
+          <span class="counter" aria-live="polite" aria-atomic="true"><span id="current">01</span><i></i>04</span>
+          <button type="button" aria-label="Previous photo"><svg><use href="#arrow"/></svg></button>
+          <button type="button" aria-label="Next photo"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="product" id="candle">
+      <div class="photo">
+        <img src="assets/macro.webp?v=7" alt="Firelight catching the fine grain of the cast concrete">
+      </div>
+      <div class="description">
+        <h2>The Candle</h2>
+        <p>We pour our candles by hand in small batches using 100% natural soy wax. Each one sits in a hand-cast concrete holder with a fine, grainy texture.</p>
+        <p>All <a class="scent-link" href="#scents">three scents</a> are made with naturally derived fragrance oils, free from parabens and phthalates.</p>
+        <button class="order" type="button">Order — $60 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+
+    <section class="product" id="refills">
+      <div class="photo">
+        <img src="assets/refill.webp?v=7" alt="An ivory soy wax refill beside its Charcoal concrete holder">
+      </div>
+      <div class="description">
+        <h2>Refills</h2>
+        <p>Keep your holder and drop in a fresh soy wax refill. Each one fits both Charcoal and Natural Stone holders.</p>
+        <dl id="scents" aria-label="Scents">
+          <div><dt>Still Bright</dt><dd>Lemon, yuzu &amp; verbena</dd></div>
+          <div><dt>After Rain</dt><dd>Basil, cucumber &amp; mint</dd></div>
+          <div><dt>Last Light</dt><dd>Sandalwood, cedarwood &amp; vanilla</dd></div>
+        </dl>
+        <button class="order" type="button">Order — $15 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+
+    <section class="product" id="tealights">
+      <img src="assets/tealights.webp?v=7" width="1536" height="1024" loading="lazy" alt="Charcoal and Natural Stone concrete holders, each with a white tealight">
+      <div class="description">
+        <h2>Tealights</h2>
+        <p>Three refills, <a class="scent-link" href="#scents">one in each scent</a>.</p>
+        <ul class="finishes" aria-label="Holder finishes">
+          <li>Charcoal</li>
+          <li>Natural Stone</li>
+        </ul>
+        <button class="order" type="button">Order — $10 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="photo"><img src="assets/dusk.webp?v=7" alt="Pour in the evening light"></div>
+      <h2>Soft. Concrete.</h2>
+    </section>
+  </main>
+
+  <footer>
+    <a class="mark" href="#top" aria-label="Pour Candles home"><svg viewBox="0 0 52 42"><use href="#rings"/></svg></a>
+    <span>© Pour Candles</span>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

@@ -1,8 +1,9 @@
-# Keep the repository scoped to the masters and Mouldlab.
+# Track the candle masters, Mouldlab and the Pour landing page.
 /*
 !/.gitignore
 !/master/
 !/mould-studio/
+!/landing-page/
 
 # Local dependencies, builds and print exports
 /mould-studio/node_modules/
