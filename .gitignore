@@ -1,0 +1,21 @@
+# Keep the repository scoped to the masters and Mouldlab.
+/*
+!/.gitignore
+!/master/
+!/mould-studio/
+
+# Local dependencies, builds and print exports
+/mould-studio/node_modules/
+/mould-studio/dist/
+/mould-studio/Mouldlab.html
+/mould-studio/*.stl
+/mould-studio/*.3mf
+/mould-studio/*.zip
+/mould-studio/result.json
+
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log

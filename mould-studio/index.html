@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouldlab · STL mould generator</title>
+<link rel="icon" href="/mark.svg">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="/mark.svg" alt="">Mouldlab</div>
+  <nav class="tabs" aria-label="Preview mode">
+    <button data-view="assembled"><i data-lucide="box"></i>Assembled</button>
+    <button data-view="exploded" class="selected"><i data-lucide="layers-3"></i>Exploded</button>
+    <button data-view="section"><i data-lucide="slice"></i>Section</button>
+    <button data-view="casting"><i data-lucide="flip-vertical-2"></i>Casting</button>
+  </nav>
+  <div class="actions">
+    <button id="help"><i data-lucide="circle-help"></i><span>How it works</span></button>
+    <button id="upload"><i data-lucide="upload"></i>Upload STL</button>
+    <input id="file" type="file" accept=".stl" hidden>
+  </div>
+</header>
+<main>
+<section class="stage" aria-label="Interactive mould preview">
+  <div id="canvas"></div>
+  <div class="filename">
+    <div class="fileicon"><i data-lucide="box"></i></div>
+    <div><h2 id="name">Cloud holder.stl</h2><p id="dimensions">Loading example…</p></div>
+  </div>
+  <button id="expand" class="floating" title="Expand preview" aria-label="Expand preview"><i data-lucide="maximize"></i></button>
+  <div class="tools floating">
+    <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-lucide="plus"></i></button>
+    <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-lucide="minus"></i></button>
+    <hr>
+    <button id="fit" title="Reset view" aria-label="Reset view"><i data-lucide="scan"></i></button>
+  </div>
+  <div id="status" role="status">Building preview…</div>
+  <div id="drag">Drop an STL to replace the model</div>
+  <div id="axis" aria-hidden="true"></div>
+  <div class="lower">
+    <div id="slice" class="floating" hidden>Cut depth<input type="range" min="5" max="95" value="50" id="cut" aria-label="Section depth"></div>
+    <div class="legend floating" aria-label="Show or hide parts">
+      <button data-part="master"><b></b>Master</button>
+      <button data-part="shell"><b></b>Shell</button>
+      <button data-part="plate"><b></b>Base plate</button>
+      <button data-part="core" hidden><b></b>Insert</button>
+      <button data-part="clip"><b></b>Clips</button>
+      <button data-part="liner" hidden><b></b>Silicone</button>
+    </div>
+  </div>
+</section>
+<aside>
+  <div class="settings">
+    <div class="title"><h1>Mould settings</h1><button id="reset" title="Reset settings"><i data-lucide="rotate-ccw"></i> Reset</button></div>
+    <div class="sliders">
+      <label>Silicone thickness<span class="unit"><input id="gapVal" type="number" step=".5" min="3" max="20" value="7"> mm</span>
+      <input id="gap" type="range" min="3" max="20" value="7" step=".5"></label>
+      <label>Shell thickness<span class="unit"><input id="wallVal" type="number" min="2" max="8" value="3" step=".5"> mm</span>
+      <input id="wall" type="range" min="2" max="8" value="3" step=".5"></label>
+    </div>
+    <div class="group">
+      <div class="setting">Master with 5 mm foot<button class="info" type="button" id="aboutFoot" aria-label="About the keyed foot"><i data-lucide="circle-help"></i></button><button id="masterStl" disabled><i data-lucide="download"></i>Save STL</button></div>
+      <div class="setting"><label for="slim">Slim liner</label><button class="info" type="button" id="aboutSlim" aria-label="About the slim liner"><i data-lucide="circle-help"></i></button><span id="footDetail"></span><input id="slim" role="switch" type="checkbox" checked></div>
+      <div class="setting"><label for="insert">Centre insert</label><button class="info" type="button" id="aboutInsert" aria-label="About centre inserts"><i data-lucide="circle-help"></i></button><span id="insertDetail"></span><input id="insert" role="switch" type="checkbox"></div>
+      <label class="setting">Engrave volumes<input id="engrave" role="switch" type="checkbox" checked></label>
+    </div>
+    <button class="warning" id="warning" disabled><i data-lucide="triangle-alert"></i><span>Checking geometry…</span><i data-lucide="chevron-right"></i></button>
+    <div class="estimates">
+      <h3>Material estimates</h3>
+      <div class="quantities">
+        <div><label><i data-lucide="droplet"></i>Silicone</label><strong id="silicone">—</strong> mL</div>
+        <div><label><i data-lucide="cuboid"></i>Concrete</label><strong id="concrete">—</strong> mL</div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <label class="setting">Include master in 3MF<input id="includeMaster" role="switch" type="checkbox" checked></label>
+    <div class="downloads">
+      <button id="project" disabled><i data-lucide="download"></i>Download 3MF</button>
+      <button id="download" disabled title="STL files and assembly guide">STL ZIP</button>
+    </div>
+    <small id="filecount">Preparing print files</small>
+  </footer>
+</aside>
+</main>
+<dialog>
+  <div class="title"><h2 id="modalTitle"></h2><button id="close" aria-label="Close"><i data-lucide="x"></i></button></div>
+  <div id="modalContent"></div>
+</dialog>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
